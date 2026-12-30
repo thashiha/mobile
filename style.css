@@ -1,0 +1,347 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+/*Navbar*/
+.navbar-brand {
+    font-size: 25px;
+    color: black !important;
+}
+
+.nav-link {
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: red !important;
+}
+/*carousel*/
+.carousel-item img{
+    width:100%;
+    height:500px;
+    object-fit: cover;
+}
+/*Her0*/
+.hero {
+    padding: 80px;
+    margin-top: 40px;
+    background-image: url("https://img.magnific.com/premium-photo/row-various-colored-styled-smartphones-were-displayed-counter_1358627-20417.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero h2 {
+    color: brown;
+    font-size: 45px;
+    font-weight: bold;
+    margin: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color:purple;
+    margin: 20px;
+    line-height: 1.8;
+}
+
+.hero img {
+    width: 100%;
+    margin-top: 30px;
+    object-fit: cover;
+}
+
+.btn-primary {
+    color: white;
+    padding: 10px 25px;
+    margin: 25px;
+}
+
+.btn-primary:hover {
+    background-color: blue;
+    color: white;
+}
+
+.product-items {
+    background-color: white;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.product-items:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 10px rgb(153, 152, 152);
+}
+
+.product-items h3 {
+    font-size: 18px;
+}
+
+/*products*/
+.product-card img {
+    width: 100%;
+    height:390px;
+    object-fit: cover;
+}
+
+.product-card h5 {
+    font-weight: bold;
+}
+
+/*about*/
+.about-hero {
+    padding: 80px;
+    background-image: url(https://img.magnific.com/premium-photo/row-various-colored-styled-smartphones-were-displayed-counter_1358627-20417.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.about-hero h3 {
+    color: brown;
+    font-size: 45px;
+    font-weight: bold;
+    margin: 20px;
+}
+
+.about-hero p {
+    font-size: 18px;
+    color:purple;
+    margin: 20px;
+    line-height: 1.8;
+}
+
+.about-description {
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.about-description:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 10px rgb(153, 152, 152);
+}
+
+/*contact*/
+.contact-hero {
+    padding: 80px;
+    background-image: url(https://img.magnific.com/premium-photo/row-various-colored-styled-smartphones-were-displayed-counter_1358627-20417.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.contact-hero h3 {
+    color: brown;
+    font-size: 45px;
+    font-weight: bold;
+    margin: 20px;
+}
+
+.contact-hero p {
+    font-size: 18px;
+    color:purple;
+    margin: 20px;
+    line-height: 1.8;
+}
+.contact-section {
+    padding: 70px;
+}
+.form-control {
+    border-radius: 10px;
+}
+.contact-info {
+    background-color:rgb(239, 231, 231);
+    padding: 30px;
+    border-radius: 15px;
+}
+.contact-info i {
+    font-size: 25px;
+    color:green;
+    margin-right: 10px;
+}
+.section-title h2{
+    text-align: center;
+}
+.form-control{
+    padding:12px;
+    border-radius: 8px;
+}
+/*login*/
+.login-form{
+    padding:20px;
+    min-height: 100vh;
+    align-items: center;
+    display: flex;
+}
+
+.login-box {
+    background-color: white;
+    width: 80%;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px black;
+    
+}
+.login-box h2 {
+    text-align: center;
+    color: #c2185b;
+    font-weight: bold;
+    font-size: 30px;
+}
+.form-label {
+    font-weight: bold;
+    color: #444;
+}
+.form-control {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+.form-check-input:checked{
+    background-color: blue;
+    border-color: black;
+}
+.forget{
+    color: blueviolet;
+    text-decoration: none;
+    font-size: 15px;
+}
+.forget:hover{
+    text-decoration: underline;
+}
+.login-btn{
+    background-color: blue;
+    color: white;
+    padding:12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.login-btn:hover{
+    background-color: red;
+    color: black;
+}
+
+/*signup*/
+.signup-form{
+    padding:20px;
+    min-height:100vh;
+    align-items: center;
+    display: flex;
+    
+}
+
+.signup-box {
+    background-color: white;
+    width: 80%;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px black;
+    
+    
+}
+.signup-box h2 {
+    text-align: center;
+    color: #c2185b;
+    font-weight: bold;
+    font-size: 30px;
+}
+.form-label {
+    font-weight: bold;
+    color: #444;
+}
+.form-control {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+.form-check-input:checked{
+    background-color: blue;
+    border-color: black;
+}
+.forget{
+    color: blueviolet;
+    text-decoration: none;
+    font-size: 15px;
+}
+.forget:hover{
+    text-decoration: underline;
+}
+.signup-btn{
+    background-color: blue;
+    color: white;
+    padding:12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.signup-btn:hover{
+    background-color: red;
+    color: black;
+}
+/*track order*/
+.track-content{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+/*footer*/
+footer {
+    background-color: grey;
+    padding: 20px;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+/*extra small to mobile
+    360px to 579px*/
+@media screen and(min-width:360px) and (max-width:579px){
+    .hero h1{
+        font-size: 25px;
+    }
+    .hero p{
+        font-size: 20px;
+    }
+}
+/*mobile to tablet
+   560px to 769px*/
+@media screen and(min-width:560px) and (max-width:769px){
+    .about-section img{
+        height:250px;
+    }
+}
+/*tablet 770px to 991px*/
+@media screen and(min-width:770px) and (max-width:991px){
+    .hero h1{
+        font-size: 28px;
+    }
+}
+/*laptop 992px to 1199px*/
+@media screen and(min-width:992px) and (max-width:1199px){
+    .about-section h3{
+        font-size: 28px;
+    }
+    .about-section p{
+        font-size: 18px;
+    }
+}
+/*desktop and large screen laptop 1200px to 1399px*/
+@media screen and(min-width:1200px) and (max-width:1399px){
+    .hero h1{
+        font-size: 25px;
+    }
+    .hero p{
+        font-size: 20px;
+    }
+}
+/*large desktop 1400px and above*/
+@media screen and(min-width:1400px){
+    .about-section h3{
+        font-size: 28px;
+    }
+}
